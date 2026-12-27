@@ -1,0 +1,19 @@
+Real photographs, camera calibration and measured correspondences
+Li, Xinyuan, Guo, Yu, Tu, Yubei, Ji, Yu, Liu, Yanchen, Ye, Jinwei and Zheng,
+Changxi (2024). Deformable Object Tracking Dataset (DOT). George Mason
+University Dataverse, version 29.0. https://doi.org/10.13021/ORC2020/XXLVXM
+C01-10.zip, C04, frames 000301 through 000450, camera 002.
+
+The source dataset is dedicated to the public domain under CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+https://creativecommons.org/publicdomain/zero/1.0/legalcode
+
+X. Li et al., Textureless Deformable Object Tracking with Invisible Markers,
+IEEE International Conference on Computational Photography, 2024.
+https://arxiv.org/abs/2308.13678
+
+All 150 camera 02 photographs were reindexed and are byte-preserved.
+The four fixed disks, last-color rule and material-grid output define a
+new derived task. The 3D source tracks are used for an author-side check.
+There was no physical staining. No generative imagery or learned labels
+were added.

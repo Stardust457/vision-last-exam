@@ -1,0 +1,51 @@
+{"step": 1, "tool": "bash", "exit_code": 1, "summary": "Listed inputs, read the calibration and checked available compute. The OpenCV import failed."}
+{"step": 2, "tool": "bash", "exit_code": 0, "summary": "Listed installed packages, memory limits and image dimensions."}
+{"step": 3, "tool": "image", "exit_code": 0, "summary": "Viewed frame 000."}
+{"step": 4, "tool": "bash", "exit_code": 0, "summary": "Drew the four circles on a contact sheet of selected frames and printed the initial grid."}
+{"step": 5, "tool": "image", "exit_code": 0, "summary": "Viewed the contact sheet."}
+{"step": 6, "tool": "bash", "exit_code": 0, "summary": "Enhanced local contrast at two scales and prepared first-frame and later-frame crops."}
+{"step": 7, "tool": "image", "exit_code": 0, "summary": "Compared the initial lattice to the enhanced first frame."}
+{"step": 8, "tool": "image", "exit_code": 0, "summary": "Viewed enhanced crops from four other frames."}
+{"step": 9, "tool": "bash", "exit_code": 0, "summary": "Measured four silhouette extremes across the entire sequence."}
+{"step": 10, "tool": "bash", "exit_code": 1, "summary": "Printed an initial color grid from the silhouette corners. The margin computation then failed on an array shape mismatch."}
+{"step": 11, "tool": "bash", "exit_code": 0, "summary": "Fixed broadcasting in the margin calculation and repeated the coarse estimate."}
+{"step": 12, "tool": "bash", "exit_code": 0, "summary": "Sampled and grouped image patches around the initial centers and inspected JPEG quantization."}
+{"step": 13, "tool": "image", "exit_code": 0, "summary": "Viewed the patch mosaic."}
+{"step": 14, "tool": "bash", "exit_code": 0, "summary": "Measured second differences on the initial lattice in both directions."}
+{"step": 15, "tool": "bash", "exit_code": 0, "summary": "Tested a directional difference-of-Gaussians marker response with an edge mask."}
+{"step": 16, "tool": "bash", "exit_code": 0, "summary": "Tracked the grid using local intensity peaks, corner locations, motion prediction and spatial smoothness."}
+{"step": 17, "tool": "bash", "exit_code": 0, "summary": "Drew estimated positions on filtered images for frames 016, 053, 080 and 149."}
+{"step": 18, "tool": "image", "exit_code": 0, "summary": "Inspected the first tracking overlays."}
+{"step": 19, "tool": "bash", "exit_code": 0, "summary": "Sampled brightness along estimated normals to check cloth edges at selected times."}
+{"step": 20, "tool": "bash", "exit_code": 0, "summary": "Prepared marker-centered patches averaged over four short time windows."}
+{"step": 21, "tool": "image", "exit_code": 0, "summary": "Inspected the aligned patch montage."}
+{"step": 22, "tool": "bash", "exit_code": 0, "summary": "Checked NumPy build options and CPU information."}
+{"step": 23, "tool": "bash", "exit_code": 0, "summary": "Measured spatial curvature, temporal acceleration and grid increments on the first estimate."}
+{"step": 24, "tool": "bash", "exit_code": 0, "summary": "Jointly refined the positions across frames using intensity, boundary and motion constraints."}
+{"step": 25, "tool": "bash", "exit_code": 0, "summary": "Prepared a second aligned montage and overlays from the joint fit."}
+{"step": 26, "tool": "image", "exit_code": 0, "summary": "Viewed the second set of aligned patches."}
+{"step": 27, "tool": "bash", "exit_code": 0, "summary": "Prepared magnified corner views and evaluated the blue-disk distance for row 2, column 15."}
+{"step": 28, "tool": "image", "exit_code": 0, "summary": "Viewed the corner detail."}
+{"step": 29, "tool": "image", "exit_code": 0, "summary": "Viewed the joint-fit overlays."}
+{"step": 30, "tool": "bash", "exit_code": 0, "summary": "Collected close-ups of selected weak or marginal contacts at specific frames."}
+{"step": 31, "tool": "image", "exit_code": 0, "summary": "Inspected the contact montage."}
+{"step": 32, "tool": "bash", "exit_code": 0, "summary": "Rechecked the end of the calibration file and image metadata."}
+{"step": 33, "tool": "bash", "exit_code": 0, "summary": "Printed signed disk distances in a short neighborhood of each selected time."}
+{"step": 34, "tool": "bash", "exit_code": 0, "summary": "Compared early and late displacements in a corner region."}
+{"step": 35, "tool": "bash", "exit_code": 0, "summary": "Compared local peak residuals for bright markers near the start and end of the sequence."}
+{"step": 36, "tool": "bash", "exit_code": 0, "summary": "Fitted local image motion near row 2, column 15 by least squares."}
+{"step": 37, "tool": "bash", "exit_code": 0, "summary": "Tested several local registration settings for the selected marks."}
+{"step": 38, "tool": "bash", "exit_code": 0, "summary": "Listed local minima of the signed distances for marks with low estimated margins."}
+{"step": 39, "tool": "bash", "exit_code": 0, "summary": "Compared additional potential contacts under different patch sizes."}
+{"step": 40, "tool": "bash", "exit_code": 0, "summary": "Swept registration radii for row 2, column 9 near the blue disk in frames 016 to 027."}
+{"step": 41, "tool": "bash", "exit_code": 0, "summary": "Listed working files and checked the clock."}
+{"step": 42, "tool": "bash", "exit_code": 0, "summary": "Compared average filtered patches for the two marker parities at initialization."}
+{"step": 43, "tool": "bash", "exit_code": 0, "summary": "Checked spatial residuals against neighboring rows and columns."}
+{"step": 44, "tool": "bash", "exit_code": 0, "summary": "Produced normalized marker averages over the first 14 and all 150 frames."}
+{"step": 45, "tool": "image", "exit_code": 0, "summary": "Inspected the normalized averages."}
+{"step": 46, "tool": "bash", "exit_code": 0, "summary": "Computed peak offsets and centroid statistics on tracked patches."}
+{"step": 47, "tool": "bash", "exit_code": 0, "summary": "Printed selected estimated positions at frames 000, 015, 022, 054 and 149."}
+{"step": 48, "tool": "bash", "exit_code": 0, "summary": "Refined local deformations using dense patches, saved a third trajectory estimate and compared results."}
+{"step": 49, "tool": "bash", "exit_code": 0, "summary": "Checked local peak behavior for six marks under the third trajectory estimate."}
+{"step": 50, "tool": "bash", "exit_code": 0, "summary": "Applied all four lights in chronological order, cross-checked the matrix, wrote answer.json and validated its structure."}
+{"step": 51, "tool": "bash", "exit_code": 0, "summary": "Removed the temporary analysis files from the isolated workspace and checked the remaining files."}

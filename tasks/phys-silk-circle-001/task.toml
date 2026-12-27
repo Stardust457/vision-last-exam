@@ -1,0 +1,41 @@
+schema_version = "1.4"
+
+artifacts = [
+    { source = "/workspace/answer.json", destination = "answer.json" },
+]
+
+[task]
+name = "vle/phys-silk-circle-001"
+version = "0.2.0"
+description = "Recover the last color left by four fixed lights on a moving 15 by 15 grid of faint silk marks across 150 ordinary-light photographs."
+keywords = ["vle", "phys", "deformable-tracking", "fluorescence", "hyper-capacity"]
+
+[metadata]
+benchmark = "Vision's Last Exam (VLE)"
+domain = "D01 Physical Sciences"
+capability = "II. Hyper-Capacity"
+modality = "multi_image"
+source_platform = "George Mason University Dataverse"
+source_id = "doi:10.13021/ORC2020/XXLVXM, v29.0, C04, frames 301-450"
+source_license = "CC0-1.0"
+face_policy = "strict_zero_face"
+audio_removed = true
+image_count = 150
+image_resolution = "1224x1024 (cam02)"
+reward_rule = "Exact match of all 225 final colors in material order. Each sampled mark center inside a closed 135 px light disk takes that color until another light replaces it. Unlit marks stay white."
+
+[agent]
+timeout_sec = 7200
+
+[environment]
+build_timeout_sec = 600
+cpus = 4
+memory_mb = 8192
+storage_mb = 10240
+workdir = "/workspace"
+network_mode = "public"
+
+[verifier]
+timeout_sec = 120
+environment_mode = "shared"
+user = "root"

@@ -1,0 +1,69 @@
+{
+  "color_order": [
+    "white",
+    "red",
+    "blue",
+    "green",
+    "yellow"
+  ],
+  "confusion_rows_gt_cols_submission": [
+    [
+      46,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      46,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      14,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      72,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      47
+    ]
+  ],
+  "subsets": {
+    "never": {
+      "total": 46,
+      "incorrect": 0
+    },
+    "one": {
+      "total": 156,
+      "incorrect": 0
+    },
+    "multiple": {
+      "total": 23,
+      "incorrect": 0
+    },
+    "lit_at_149": {
+      "total": 100,
+      "incorrect": 0
+    },
+    "last_lit_earlier": {
+      "total": 79,
+      "incorrect": 0
+    }
+  },
+  "incorrect_cells": []
+}

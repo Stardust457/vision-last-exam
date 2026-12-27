@@ -1,0 +1,72 @@
+[
+  {
+    "changes_to_defaults": {},
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 0,
+    "estimated_min_decision_margin_px": 1.632471340650767
+  },
+  {
+    "changes_to_defaults": {
+      "temperature": 0.6
+    },
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 0,
+    "estimated_min_decision_margin_px": 1.6163539565096983
+  },
+  {
+    "changes_to_defaults": {
+      "temperature": 0.72
+    },
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 3,
+    "estimated_min_decision_margin_px": 1.444670942365832
+  },
+  {
+    "changes_to_defaults": {
+      "shape": 0.2
+    },
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 2,
+    "estimated_min_decision_margin_px": 1.4504131315796371
+  },
+  {
+    "changes_to_defaults": {
+      "shape": 0.3
+    },
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 2,
+    "estimated_min_decision_margin_px": 1.63356469141209
+  },
+  {
+    "changes_to_defaults": {
+      "bending": 1.25
+    },
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 2,
+    "estimated_min_decision_margin_px": 1.6490159969792444
+  },
+  {
+    "changes_to_defaults": {
+      "bending": 1.75
+    },
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 2,
+    "estimated_min_decision_margin_px": 1.6288163299533096
+  },
+  {
+    "changes_to_defaults": {
+      "inertia": 0.02
+    },
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 2,
+    "estimated_min_decision_margin_px": 1.6199687962648852
+  },
+  {
+    "changes_to_defaults": {
+      "inertia": 0.04
+    },
+    "different_cells_vs_default": 0,
+    "different_last_hit_frames_vs_default": 2,
+    "estimated_min_decision_margin_px": 1.6462221849150183
+  }
+]

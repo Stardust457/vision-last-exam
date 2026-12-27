@@ -1,0 +1,250 @@
+[
+  {
+    "step": 21,
+    "attempt": 1,
+    "error": "SSLError",
+    "host_start_s": 225.053,
+    "host_end_s": 228.106,
+    "elapsed_s": 3.053
+  },
+  {
+    "step": 45,
+    "attempt": 1,
+    "error": "SSLError",
+    "host_start_s": 1167.751,
+    "host_end_s": 1170.782,
+    "elapsed_s": 3.031
+  },
+  {
+    "step": 45,
+    "attempt": 2,
+    "error": "ProxyError",
+    "host_start_s": 1174.783,
+    "host_end_s": 1174.968,
+    "elapsed_s": 0.185
+  },
+  {
+    "step": 68,
+    "attempt": 1,
+    "error": "SSLError",
+    "host_start_s": 2137.497,
+    "host_end_s": 2140.536,
+    "elapsed_s": 3.039
+  },
+  {
+    "step": 68,
+    "attempt": 2,
+    "error": "ProxyError",
+    "host_start_s": 2144.537,
+    "host_end_s": 2149.558,
+    "elapsed_s": 5.021
+  },
+  {
+    "step": 68,
+    "attempt": 3,
+    "error": "SSLError",
+    "host_start_s": 2157.559,
+    "host_end_s": 2162.593,
+    "elapsed_s": 5.034
+  },
+  {
+    "step": 69,
+    "attempt": 1,
+    "error": "SSLError",
+    "host_start_s": 2224.556,
+    "host_end_s": 2227.585,
+    "elapsed_s": 3.03
+  },
+  {
+    "step": 69,
+    "attempt": 2,
+    "error": "ProxyError",
+    "host_start_s": 2231.587,
+    "host_end_s": 2264.461,
+    "elapsed_s": 32.875
+  },
+  {
+    "step": 83,
+    "attempt": 1,
+    "error": "SSLError",
+    "host_start_s": 3128.792,
+    "host_end_s": 3130.637,
+    "elapsed_s": 1.845
+  },
+  {
+    "step": 92,
+    "attempt": 1,
+    "error": "ProxyError",
+    "host_start_s": 3667.522,
+    "host_end_s": 3698.698,
+    "elapsed_s": 31.176
+  },
+  {
+    "step": 97,
+    "attempt": 1,
+    "error": "ProxyError",
+    "host_start_s": 4045.039,
+    "host_end_s": 4091.814,
+    "elapsed_s": 46.776
+  },
+  {
+    "step": 97,
+    "attempt": 2,
+    "error": "ProxyError",
+    "host_start_s": 4095.815,
+    "host_end_s": 4128.484,
+    "elapsed_s": 32.669
+  },
+  {
+    "step": 97,
+    "attempt": 3,
+    "error": "ProxyError",
+    "host_start_s": 4136.486,
+    "host_end_s": 4173.284,
+    "elapsed_s": 36.798
+  },
+  {
+    "step": 99,
+    "attempt": 1,
+    "error": "ProxyError",
+    "host_start_s": 4579.182,
+    "host_end_s": 4613.382,
+    "elapsed_s": 34.2
+  },
+  {
+    "step": 102,
+    "attempt": 1,
+    "error": "ProxyError",
+    "host_start_s": 4909.637,
+    "host_end_s": 4943.216,
+    "elapsed_s": 33.579
+  },
+  {
+    "step": 102,
+    "attempt": 2,
+    "error": "ProxyError",
+    "host_start_s": 4947.217,
+    "host_end_s": 4977.74,
+    "elapsed_s": 30.523
+  },
+  {
+    "step": 106,
+    "attempt": 1,
+    "error": "ProxyError",
+    "host_start_s": 5434.086,
+    "host_end_s": 5466.638,
+    "elapsed_s": 32.552
+  },
+  {
+    "step": 106,
+    "attempt": 2,
+    "error": "ProxyError",
+    "host_start_s": 5470.64,
+    "host_end_s": 5501.652,
+    "elapsed_s": 31.012
+  },
+  {
+    "step": 106,
+    "attempt": 3,
+    "error": "ProxyError",
+    "host_start_s": 5509.653,
+    "host_end_s": 5543.946,
+    "elapsed_s": 34.293
+  },
+  {
+    "step": 106,
+    "attempt": 4,
+    "error": "ProxyError",
+    "host_start_s": 5555.947,
+    "host_end_s": 5587.448,
+    "elapsed_s": 31.501
+  },
+  {
+    "step": 106,
+    "attempt": 5,
+    "error": "ProxyError",
+    "host_start_s": 5603.449,
+    "host_end_s": 5608.518,
+    "elapsed_s": 5.068
+  },
+  {
+    "step": 107,
+    "attempt": 1,
+    "error": "ProxyError",
+    "host_start_s": 5779.145,
+    "host_end_s": 5810.349,
+    "elapsed_s": 31.204
+  },
+  {
+    "step": 107,
+    "attempt": 2,
+    "error": "ProxyError",
+    "host_start_s": 5814.351,
+    "host_end_s": 5844.936,
+    "elapsed_s": 30.585
+  },
+  {
+    "step": 107,
+    "attempt": 3,
+    "error": "ProxyError",
+    "host_start_s": 5852.938,
+    "host_end_s": 5883.885,
+    "elapsed_s": 30.947
+  },
+  {
+    "step": 107,
+    "attempt": 4,
+    "error": "ProxyError",
+    "host_start_s": 5895.886,
+    "host_end_s": 5926.707,
+    "elapsed_s": 30.82
+  },
+  {
+    "step": 107,
+    "attempt": 5,
+    "error": "ProxyError",
+    "host_start_s": 5942.708,
+    "host_end_s": 5975.721,
+    "elapsed_s": 33.013
+  },
+  {
+    "step": 107,
+    "attempt": 6,
+    "error": "ProxyError",
+    "host_start_s": 5995.723,
+    "host_end_s": 6032.429,
+    "elapsed_s": 36.706
+  },
+  {
+    "step": 107,
+    "attempt": 7,
+    "error": "ProxyError",
+    "host_start_s": 6056.429,
+    "host_end_s": 6087.053,
+    "elapsed_s": 30.624
+  },
+  {
+    "step": 107,
+    "attempt": 8,
+    "error": "ProxyError",
+    "host_start_s": 6115.055,
+    "host_end_s": 6147.203,
+    "elapsed_s": 32.147
+  },
+  {
+    "step": 107,
+    "attempt": 9,
+    "error": "ProxyError",
+    "host_start_s": 6177.204,
+    "host_end_s": 6207.801,
+    "elapsed_s": 30.597
+  },
+  {
+    "step": 107,
+    "attempt": 10,
+    "error": "ProxyError",
+    "host_start_s": 6237.803,
+    "host_end_s": 6269.145,
+    "elapsed_s": 31.343
+  }
+]

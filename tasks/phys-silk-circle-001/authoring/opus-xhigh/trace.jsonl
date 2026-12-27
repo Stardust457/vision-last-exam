@@ -1,0 +1,106 @@
+{"step": 1, "tool": "bash", "exit_code": 0, "host_end_s": 4.013, "guest_end_s": 4.082, "summary": "Listed the working directory and inspected the calibration file and frame names."}
+{"step": 2, "tool": "bash", "exit_code": 0, "host_end_s": 7.521, "guest_end_s": 7.239, "summary": "Checked frame dimensions, image mode and input filenames."}
+{"step": 3, "tool": "image", "exit_code": 0, "host_end_s": 10.893, "guest_end_s": 10.272, "summary": "Viewed the first ordinary-light image."}
+{"step": 4, "tool": "bash", "exit_code": 0, "host_end_s": 17.271, "guest_end_s": 16.015, "summary": "Drew the supplied marker coordinates on the first frame."}
+{"step": 5, "tool": "image", "exit_code": 0, "host_end_s": 20.846, "guest_end_s": 19.229, "summary": "Viewed the initial marker overlay."}
+{"step": 6, "tool": "bash", "exit_code": 0, "host_end_s": 32.143, "guest_end_s": 29.399, "summary": "Made a contact sheet of frames sampled at intervals of ten."}
+{"step": 7, "tool": "image", "exit_code": 0, "host_end_s": 38.449, "guest_end_s": 35.064, "summary": "Viewed the contact sheet."}
+{"step": 8, "tool": "bash", "exit_code": 0, "host_end_s": 51.451, "guest_end_s": 46.776, "summary": "Inspected grayscale neighborhoods at selected marker centers."}
+{"step": 9, "tool": "bash", "exit_code": 1, "host_end_s": 61.237, "guest_end_s": 55.584, "summary": "Attempted local contrast enhancement with OpenCV."}
+{"step": 10, "tool": "bash", "exit_code": 0, "host_end_s": 67.795, "guest_end_s": 61.486, "summary": "Checked available Python imaging and numerical packages."}
+{"step": 11, "tool": "bash", "exit_code": 0, "host_end_s": 77.004, "guest_end_s": 69.774, "summary": "Applied high-pass filtering and local normalization to the first frame with SciPy."}
+{"step": 12, "tool": "image", "exit_code": 0, "host_end_s": 84.949, "guest_end_s": 76.918, "summary": "Inspected the normalized crop."}
+{"step": 13, "tool": "bash", "exit_code": 0, "host_end_s": 97.51, "guest_end_s": 88.229, "summary": "Averaged 21 by 21 pixel patches sampled at subpixel coordinates."}
+{"step": 14, "tool": "bash", "exit_code": 0, "host_end_s": 111.748, "guest_end_s": 101.042, "summary": "Computed an average high-pass patch around the initial marker centers."}
+{"step": 15, "tool": "bash", "exit_code": 0, "host_end_s": 135.66, "guest_end_s": 122.566, "summary": "Compared filter responses at calibrated and random locations."}
+{"step": 16, "tool": "bash", "exit_code": 0, "host_end_s": 149.194, "guest_end_s": 134.745, "summary": "Overlaid the initial centers on a locally standardized image."}
+{"step": 17, "tool": "image", "exit_code": 0, "host_end_s": 158.918, "guest_end_s": 143.475, "summary": "Viewed the normalized marker overlay."}
+{"step": 18, "tool": "bash", "exit_code": 0, "host_end_s": 171.999, "guest_end_s": 155.269, "summary": "Prepared a contrast-stretched grayscale crop."}
+{"step": 19, "tool": "image", "exit_code": 0, "host_end_s": 189.596, "guest_end_s": 171.105, "summary": "Viewed the stretched crop."}
+{"step": 20, "tool": "bash", "exit_code": 0, "host_end_s": 225.052, "guest_end_s": 203.017, "summary": "Prepared labeled grayscale enhancements of ten frames from the sequence."}
+{"step": 21, "tool": "image", "exit_code": 0, "host_end_s": 248.893, "guest_end_s": 224.473, "summary": "Inspected enhanced frame 060."}
+{"step": 22, "tool": "bash", "exit_code": 0, "host_end_s": 277.394, "guest_end_s": 250.124, "summary": "Compared local intensity contrast over several Gaussian filter scales."}
+{"step": 23, "tool": "bash", "exit_code": 1, "host_end_s": 296.523, "guest_end_s": 267.341, "summary": "Attempted a patch mosaic. An array-size mismatch prevented completion."}
+{"step": 24, "tool": "bash", "exit_code": 0, "host_end_s": 313.061, "guest_end_s": 282.226, "summary": "Rebuilt the patch mosaic with uniform tile dimensions."}
+{"step": 25, "tool": "image", "exit_code": 0, "host_end_s": 323.698, "guest_end_s": 291.798, "summary": "Viewed the enlarged patch mosaic."}
+{"step": 26, "tool": "bash", "exit_code": 0, "host_end_s": 341.167, "guest_end_s": 307.52, "summary": "Placed the given centers on a contrast-stretched version of the first image."}
+{"step": 27, "tool": "image", "exit_code": 0, "host_end_s": 353.658, "guest_end_s": 318.754, "summary": "Viewed the grayscale overlay."}
+{"step": 28, "tool": "bash", "exit_code": 0, "host_end_s": 383.174, "guest_end_s": 345.328, "summary": "Estimated global translations of selected frames by phase correlation."}
+{"step": 29, "tool": "bash", "exit_code": 0, "host_end_s": 403.066, "guest_end_s": 363.23, "summary": "Measured frame-to-frame translations for the first twenty images."}
+{"step": 30, "tool": "bash", "exit_code": 0, "host_end_s": 435.352, "guest_end_s": 392.288, "summary": "Made a contact sheet of frames 000, 001, 002, 005, 010 and 015."}
+{"step": 31, "tool": "image", "exit_code": 0, "host_end_s": 448.575, "guest_end_s": 404.184, "summary": "Inspected the early sequence."}
+{"step": 32, "tool": "bash", "exit_code": 0, "host_end_s": 488.724, "guest_end_s": 440.322, "summary": "Constructed a marker template from observed patches and measured distances to response peaks."}
+{"step": 33, "tool": "bash", "exit_code": 0, "host_end_s": 523.704, "guest_end_s": 471.805, "summary": "Implemented a local patch tracker and inspected the dispersion of its displacement estimates."}
+{"step": 34, "tool": "bash", "exit_code": 0, "host_end_s": 560.961, "guest_end_s": 505.335, "summary": "Prepared a magnified view around the center of the initial grid."}
+{"step": 35, "tool": "image", "exit_code": 0, "host_end_s": 571.045, "guest_end_s": 514.41, "summary": "Viewed the magnified grid."}
+{"step": 36, "tool": "bash", "exit_code": 0, "host_end_s": 703.715, "guest_end_s": 633.815, "summary": "Ran the initial sequential patch tracker on the full recording with patch radius 20 and search radius 35."}
+{"step": 37, "tool": "bash", "exit_code": 0, "host_end_s": 722.881, "guest_end_s": 651.063, "summary": "Checked neighbor spacing on the estimated lattice at ten frames."}
+{"step": 38, "tool": "bash", "exit_code": 0, "host_end_s": 776.105, "guest_end_s": 698.96, "summary": "Inspected the largest displacements from frame 000 to 001."}
+{"step": 39, "tool": "bash", "exit_code": 0, "host_end_s": 831.031, "guest_end_s": 748.399, "summary": "Examined the largest foreground component in thresholded frames."}
+{"step": 40, "tool": "bash", "exit_code": 0, "host_end_s": 939.631, "guest_end_s": 846.139, "summary": "Re-ran tracking on a subset of interior marks and measured changes in their spacing."}
+{"step": 41, "tool": "image", "exit_code": 0, "host_end_s": 983.094, "guest_end_s": 885.255, "summary": "Viewed the earlier average high-pass marker patch."}
+{"step": 42, "tool": "bash", "exit_code": 0, "host_end_s": 1101.475, "guest_end_s": 991.798, "summary": "Measured center residuals after fitting quadratic intensity surfaces to marker neighborhoods."}
+{"step": 43, "tool": "bash", "exit_code": 0, "host_end_s": 1131.929, "guest_end_s": 1019.207, "summary": "Compared offsets to local correlation maxima across several search widths."}
+{"step": 44, "tool": "bash", "exit_code": 0, "host_end_s": 1167.75, "guest_end_s": 1051.446, "summary": "Checked template correlation numerically against direct patch products."}
+{"step": 45, "tool": "bash", "exit_code": 0, "host_end_s": 1219.661, "guest_end_s": 1098.166, "summary": "Sorted samples by their responses and prepared a comparison of the extremes."}
+{"step": 46, "tool": "bash", "exit_code": 0, "host_end_s": 1248.449, "guest_end_s": 1124.075, "summary": "Estimated a marker template from the interior grid and saved its image and array."}
+{"step": 47, "tool": "image", "exit_code": 0, "host_end_s": 1279.801, "guest_end_s": 1152.286, "summary": "Viewed the interior marker template."}
+{"step": 48, "tool": "bash", "exit_code": 0, "host_end_s": 1297.469, "guest_end_s": 1168.193, "summary": "Built a sorted interior patch comparison."}
+{"step": 49, "tool": "image", "exit_code": 0, "host_end_s": 1309.053, "guest_end_s": 1178.618, "summary": "Inspected the sorted interior patches."}
+{"step": 50, "tool": "bash", "exit_code": 0, "host_end_s": 1328.743, "guest_end_s": 1196.34, "summary": "Computed template responses on the 15 by 15 lattice after removing local trends."}
+{"step": 51, "tool": "bash", "exit_code": 1, "host_end_s": 1370.374, "guest_end_s": 1233.808, "summary": "Attempted to prepare a central parity comparison. The sampling coordinates had inconsistent shapes."}
+{"step": 52, "tool": "bash", "exit_code": 0, "host_end_s": 1391.054, "guest_end_s": 1252.419, "summary": "Recomputed central checkerboard crops."}
+{"step": 53, "tool": "image", "exit_code": 0, "host_end_s": 1408.205, "guest_end_s": 1267.854, "summary": "Viewed the alternating patches."}
+{"step": 54, "tool": "bash", "exit_code": 0, "host_end_s": 1448.704, "guest_end_s": 1304.304, "summary": "Filtered the first image at several spatial scales."}
+{"step": 55, "tool": "image", "exit_code": 0, "host_end_s": 1463.583, "guest_end_s": 1317.688, "summary": "Viewed the response for sigma 2."}
+{"step": 56, "tool": "bash", "exit_code": 0, "host_end_s": 1483.55, "guest_end_s": 1335.666, "summary": "Prepared a filtered image with an initial-grid overlay."}
+{"step": 57, "tool": "image", "exit_code": 0, "host_end_s": 1510.448, "guest_end_s": 1359.869, "summary": "Viewed the high-pass overlay."}
+{"step": 58, "tool": "bash", "exit_code": 0, "host_end_s": 1547.589, "guest_end_s": 1393.301, "summary": "Magnified the filtered overlay around 25 central points."}
+{"step": 59, "tool": "image", "exit_code": 0, "host_end_s": 1602.602, "guest_end_s": 1442.812, "summary": "Viewed the enlarged filtered grid."}
+{"step": 60, "tool": "bash", "exit_code": 0, "host_end_s": 1635.94, "guest_end_s": 1472.816, "summary": "Measured local contrast separately on the two checkerboard parities."}
+{"step": 61, "tool": "bash", "exit_code": 0, "host_end_s": 1673.2, "guest_end_s": 1506.351, "summary": "Computed separate patch averages after removing a fitted intensity plane."}
+{"step": 62, "tool": "image", "exit_code": 0, "host_end_s": 1724.791, "guest_end_s": 1552.782, "summary": "Inspected the average for the even parity."}
+{"step": 63, "tool": "image", "exit_code": 0, "host_end_s": 1775.238, "guest_end_s": 1598.186, "summary": "Inspected the average for the odd parity."}
+{"step": 64, "tool": "bash", "exit_code": 0, "host_end_s": 1843.413, "guest_end_s": 1659.542, "summary": "Compared the filtered marker signal with 5,000 locations sampled within the initial grid hull."}
+{"step": 65, "tool": "bash", "exit_code": 0, "host_end_s": 1931.809, "guest_end_s": 1739.099, "summary": "Applied a filtered response map and checked displacement and spacing on a subset of marks."}
+{"step": 66, "tool": "bash", "exit_code": 0, "host_end_s": 2005.602, "guest_end_s": 1805.512, "summary": "Measured response variation on rings around the even-parity centers."}
+{"step": 67, "tool": "bash", "exit_code": 0, "host_end_s": 2137.496, "guest_end_s": 1924.217, "summary": "Used thin-plate interpolation from half the initial marks to estimate the other half at several smoothing strengths."}
+{"step": 68, "tool": "bash", "exit_code": 0, "host_end_s": 2224.555, "guest_end_s": 2002.571, "summary": "Compared template-center and nearby ring responses by parity."}
+{"step": 69, "tool": "bash", "exit_code": 0, "host_end_s": 2329.52, "guest_end_s": 2097.039, "summary": "Tested local neighbor averages and polynomial interpolation on withheld initial grid positions."}
+{"step": 70, "tool": "bash", "exit_code": 0, "host_end_s": 2412.329, "guest_end_s": 2171.567, "summary": "Measured offsets of nearby response maxima for even-parity marks."}
+{"step": 71, "tool": "bash", "exit_code": 0, "host_end_s": 2503.367, "guest_end_s": 2253.501, "summary": "Evaluated phase-correlation shifts and changes in motion over the recording."}
+{"step": 72, "tool": "bash", "exit_code": 0, "host_end_s": 2599.023, "guest_end_s": 2339.592, "summary": "Built a prototype combining patch matching, polynomial fits and marker refinement and tested initialization."}
+{"step": 73, "tool": "bash", "exit_code": 1, "host_end_s": 2669.543, "guest_end_s": 2403.06, "summary": "Attempted the even-parity tracker. A diagnostic array assignment had incompatible sizes."}
+{"step": 74, "tool": "bash", "exit_code": 0, "host_end_s": 2753.843, "guest_end_s": 2478.929, "summary": "Removed a diagnostic assignment and reran the tracker."}
+{"step": 75, "tool": "bash", "exit_code": 0, "host_end_s": 2791.769, "guest_end_s": 2513.063, "summary": "Measured geometry of the resulting subgrid at selected frames."}
+{"step": 76, "tool": "bash", "exit_code": 0, "host_end_s": 2822.526, "guest_end_s": 2540.744, "summary": "Prepared seven raw-image overlays of that subgrid."}
+{"step": 77, "tool": "image", "exit_code": 0, "host_end_s": 2850.622, "guest_end_s": 2566.022, "summary": "Viewed the frame 001 overlay."}
+{"step": 78, "tool": "bash", "exit_code": 0, "host_end_s": 2878.514, "guest_end_s": 2591.133, "summary": "Prepared filtered tracking overlays at four times."}
+{"step": 79, "tool": "image", "exit_code": 0, "host_end_s": 2896.91, "guest_end_s": 2607.681, "summary": "Viewed enhanced frame 001 with estimated marks."}
+{"step": 80, "tool": "image", "exit_code": 0, "host_end_s": 2913.946, "guest_end_s": 2623.019, "summary": "Viewed enhanced frame 149 with estimated marks."}
+{"step": 81, "tool": "image", "exit_code": 0, "host_end_s": 2932.322, "guest_end_s": 2639.557, "summary": "Viewed enhanced frame 070 with estimated marks."}
+{"step": 82, "tool": "bash", "exit_code": 0, "host_end_s": 3128.79, "guest_end_s": 2816.377, "summary": "Checked local consistency of estimated displacements using nearby even-parity points."}
+{"step": 83, "tool": "bash", "exit_code": 0, "host_end_s": 3214.164, "guest_end_s": 2893.219, "summary": "Prepared close-ups with crosshairs at estimated corner locations."}
+{"step": 84, "tool": "image", "exit_code": 0, "host_end_s": 3243.933, "guest_end_s": 2920.01, "summary": "Inspected the frame 001 corner close-ups."}
+{"step": 85, "tool": "bash", "exit_code": 1, "host_end_s": 3306.986, "guest_end_s": 2976.758, "summary": "Reported interpolation errors, then failed during an additional neighborhood check."}
+{"step": 86, "tool": "bash", "exit_code": 0, "host_end_s": 3338.44, "guest_end_s": 3005.067, "summary": "Inspected initial corner neighborhoods with band-pass filtering."}
+{"step": 87, "tool": "image", "exit_code": 0, "host_end_s": 3367.614, "guest_end_s": 3031.322, "summary": "Viewed the frame 000 corner close-ups."}
+{"step": 88, "tool": "bash", "exit_code": 0, "host_end_s": 3428.226, "guest_end_s": 3085.875, "summary": "Estimated foreground masks from RGB channels on four frames."}
+{"step": 89, "tool": "image", "exit_code": 0, "host_end_s": 3469.228, "guest_end_s": 3122.776, "summary": "Viewed the first segmentation mask."}
+{"step": 90, "tool": "bash", "exit_code": 0, "host_end_s": 3557.18, "guest_end_s": 3201.933, "summary": "Processed all 150 frame masks and measured their areas."}
+{"step": 91, "tool": "bash", "exit_code": 0, "host_end_s": 3667.521, "guest_end_s": 3301.239, "summary": "Compared a patch tracker restricted to the foreground with the previous estimates."}
+{"step": 92, "tool": "bash", "exit_code": 0, "host_end_s": 3757.923, "guest_end_s": 3382.6, "summary": "Prepared a visualization of the masked tracking candidates on frame 001."}
+{"step": 93, "tool": "image", "exit_code": 0, "host_end_s": 3812.671, "guest_end_s": 3431.87, "summary": "Viewed the candidate overlay."}
+{"step": 94, "tool": "bash", "exit_code": 0, "host_end_s": 3926.224, "guest_end_s": 3534.073, "summary": "Measured round-trip errors by tracking from frame 000 to 001 and back."}
+{"step": 95, "tool": "bash", "exit_code": 0, "host_end_s": 3991.514, "guest_end_s": 3592.835, "summary": "Checked the fraction of each tracking window covered by the initial fabric mask."}
+{"step": 96, "tool": "bash", "exit_code": 0, "host_end_s": 4045.036, "guest_end_s": 3641.003, "summary": "Timed a masked tracking step on 113 positions."}
+{"step": 97, "tool": "bash", "exit_code": null, "host_end_s": 4379.635, "guest_end_s": 3942.135, "summary": "Started forward and reverse masked tracking. The individual shell command exceeded its 120-second limit."}
+{"step": 98, "tool": "bash", "exit_code": 0, "host_end_s": 4579.181, "guest_end_s": 4121.734, "summary": "Reran the same script with 500 seconds allowed and obtained forward and reverse tracks."}
+{"step": 99, "tool": "bash", "exit_code": 0, "host_end_s": 4760.559, "guest_end_s": 4284.974, "summary": "Checked the forward trajectories using local fits that excluded the evaluated point."}
+{"step": 100, "tool": "bash", "exit_code": 0, "host_end_s": 4815.721, "guest_end_s": 4334.621, "summary": "Inspected the first step of six trajectories near an edge."}
+{"step": 101, "tool": "bash", "exit_code": 0, "host_end_s": 4909.636, "guest_end_s": 4419.143, "summary": "Checked a weighted local motion fit for a first-row point."}
+{"step": 102, "tool": "bash", "exit_code": 0, "host_end_s": 5057.408, "guest_end_s": 4552.139, "summary": "Checked local fits on the initial coordinates of even-parity marks."}
+{"step": 103, "tool": "bash", "exit_code": 0, "host_end_s": 5107.389, "guest_end_s": 4597.121, "summary": "Evaluated a neighborhood motion fit on displacements between frames 000 and 001."}
+{"step": 104, "tool": "bash", "exit_code": 0, "host_end_s": 5361.117, "guest_end_s": 4825.477, "summary": "Ran a revised tracker combining masked motion, local regression and marker evidence."}
+{"step": 105, "tool": "bash", "exit_code": 0, "host_end_s": 5434.084, "guest_end_s": 4891.147, "summary": "Checked the revised estimates and response values at several frames including 149."}
+{"step": 106, "tool": "bash", "exit_code": 0, "host_end_s": 5779.143, "guest_end_s": 5201.701, "summary": "Compared selected pairs of marks near the lattice boundary in the revised trajectory."}

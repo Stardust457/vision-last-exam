@@ -1,0 +1,131 @@
+{
+  "status": "infrastructure_failure",
+  "valid_model_failure": false,
+  "answer_submitted": false,
+  "agent_timed_out": false,
+  "raw_verifier": {
+    "reward": 0,
+    "error": "Missing or unreadable answer file."
+  },
+  "harbor_exception": "Opus relay client reported an infrastructure failure",
+  "same_initial_prompt_as_astra": true,
+  "matching_runtime_files": 160,
+  "images": 150,
+  "bytes": 5549554,
+  "isolation": {
+    "single_member": true,
+    "internal": true,
+    "default_route": false,
+    "mounts": [],
+    "gateway": "isolated"
+  },
+  "model_returned": "claude-opus-5-6",
+  "relay": "https://api.inferera.com/v1/messages",
+  "effort_requested": "xhigh",
+  "effort_echo_count": 0,
+  "completed_requests": 106,
+  "tool_calls": {
+    "bash": 78,
+    "image": 28
+  },
+  "usage_completed_requests_only": {
+    "input_tokens": 214,
+    "cache_read_input_tokens": 18659165,
+    "cache_creation_input_tokens": 958193,
+    "output_tokens": 340316
+  },
+  "host_seconds": 6269.149,
+  "harbor_agent_seconds": 5642.707,
+  "clock_checks": [
+    {
+      "phase": "before",
+      "host_seconds": 5161.06,
+      "guest_seconds": 4645.82,
+      "answer": "absent",
+      "host_after_s": 5162.528
+    },
+    {
+      "phase": "host_90m",
+      "host_seconds": 5399.6,
+      "guest_seconds": 4859.82,
+      "answer": "absent",
+      "host_after_s": 5400.415
+    },
+    {
+      "phase": "guest_90m",
+      "host_seconds": 5941.43,
+      "guest_seconds": 5347.82,
+      "answer": "absent",
+      "host_after_s": 5942.274
+    },
+    {
+      "phase": "guest_90m",
+      "host_seconds": 5995.29,
+      "guest_seconds": 5395.82,
+      "answer": "absent",
+      "host_after_s": 5995.876
+    },
+    {
+      "phase": "guest_90m",
+      "host_seconds": 6000.89,
+      "guest_seconds": 5400.82,
+      "answer": "absent",
+      "host_after_s": 6001.449
+    }
+  ],
+  "transport_failures": {
+    "SSLError": 6,
+    "ProxyError": 25
+  },
+  "seconds_in_failed_requests_excluding_backoff": 755.246,
+  "failed_step": 107,
+  "last_step_attempts": 10,
+  "final_failure_window_seconds": 490.0,
+  "tool_command_failures": [
+    9,
+    23,
+    51,
+    73,
+    85,
+    97
+  ],
+  "intermediate_diagnostics_only": [
+    {
+      "frame": 149,
+      "one_based_positions": [
+        [
+          5,
+          1
+        ],
+        [
+          7,
+          1
+        ]
+      ],
+      "opus_printed_separation_px": 253.8,
+      "dot_annotation_separation_px": 55.845
+    },
+    {
+      "frame": 149,
+      "one_based_positions": [
+        [
+          8,
+          4
+        ],
+        [
+          8,
+          6
+        ]
+      ],
+      "opus_printed_separation_px": 0.0,
+      "dot_annotation_separation_px": 45.043
+    }
+  ],
+  "comparison": {
+    "seconds": 5400,
+    "result": "no submission",
+    "score": 0,
+    "task_timeout_seconds": 7200,
+    "source": "retrospective local comparison"
+  }
+}
