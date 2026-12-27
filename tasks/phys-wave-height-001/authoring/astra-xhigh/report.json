@@ -1,0 +1,11 @@
+{
+  "reward": 0,
+  "checks": {
+    "frame": true,
+    "highest_point": true,
+    "lowest_point": true,
+    "height_difference_mm": false
+  },
+  "frame_error": 0,
+  "absolute_error_mm": "1.13499"
+}

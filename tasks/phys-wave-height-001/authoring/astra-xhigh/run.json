@@ -1,0 +1,77 @@
+{
+  "date_utc": "2026-12-27",
+  "agent": {
+    "provider": "OpenAI",
+    "interface": "Responses API",
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "xhigh",
+    "web_search": false,
+    "store": false,
+    "tools": [
+      "bash",
+      "image"
+    ],
+    "initial_messages": 1,
+    "initial_data": "Container tool instructions and the unmodified task prompt. No previous messages or scoring feedback."
+  },
+  "environment": {
+    "harbor": "0.31.0",
+    "docker_engine": "29.10.2",
+    "python": "3.11.18",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "pillow": "11.3.0",
+    "cpus": 4.0,
+    "memory_mib": 8192,
+    "agent_timeout_sec": 7200,
+    "verifier_timeout_sec": 120,
+    "network_internal": true,
+    "gateway_mode": "isolated",
+    "network_members": 1,
+    "default_ipv4_route": false,
+    "host_mounts": 0,
+    "privileged": false,
+    "initial_workspace": {
+      "tiff_frames": 6,
+      "calibration_files": 1,
+      "other_files": 0
+    }
+  },
+  "controls": {
+    "oracle_reward": 1,
+    "nop_reward": 0
+  },
+  "excluded_starts": [
+    {
+      "reason": "HTTP 400 on first request",
+      "completed_responses": 0,
+      "submitted": false
+    },
+    {
+      "reason": "TLS connection error at step 11",
+      "completed_responses": 10,
+      "submitted": false
+    }
+  ],
+  "completed_trial": {
+    "submitted": true,
+    "agent_execution_sec": 1759.62,
+    "api_completed_responses": 65,
+    "responses_confirming_requested_model_and_effort": 65,
+    "recovered_proxy_errors_by_step": {
+      "1": 2,
+      "3": 3
+    },
+    "tool_calls": 64,
+    "bash_calls": 57,
+    "image_calls": 7,
+    "nonzero_exit_steps": [
+      2,
+      3,
+      19
+    ],
+    "harbor_exception": null,
+    "timed_out": false,
+    "reward": 0
+  }
+}

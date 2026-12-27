@@ -2,6 +2,12 @@
 
 The [task](../instruction.md) asks which of six frames has the largest **simultaneous** water level difference across eight gauges. We used the gauge readings to establish the answer. The [reference solution](../solution/solve.py) uses only the six images and [calibration file](../environment/assets/calibration.json). It finds the same frame and both gauges, with an absolute error of **0.86679 mm** against the **1.00 mm** limit.
 
+## What makes this task different
+
+**D01 Physical Sciences · III. Super-Decoding.** No gauge scale or side view of the waterline is visible. Even with unlimited zoom and frame stepping, an observer sees a mosaic of intensities. To obtain millimeters, the solver must combine four channels, resolve the sign and magnitude of the slope over seven intervals and integrate using the physical spacing. The two largest measured spans differ by only 0.364165 mm. Watching the highest point alone picks the wrong frame.
+
+The [photoelastic stress task](https://github.com/vision-last-exam/vision-last-exam/tree/main/tasks/phys-photoelastic-stress-001) ranks loads using colored fringes. The [opaque vessel task](https://github.com/vision-last-exam/vision-last-exam/tree/main/tasks/phys-hidden-prop-av-001) uses audiovisual evidence from pouring, and the [poured mass task](https://github.com/vision-last-exam/vision-last-exam/tree/main/tasks/phys-pour-volume-001) estimates how much water enters a vessel. Here the target is a simultaneous spatial range reconstructed from reflected polarization. The contribution is the six-frame benchmark with ordered extrema and an instrument-based check. The original recordings and the underlying polarimetric measurement problem come from the cited researchers.
+
 ## Where the six images came from
 
 Ginio and colleagues recorded mechanically generated waves with a polarization camera and eight wave gauges. We used experiment 30 from their [ScienceDB dataset](https://doi.org/10.57760/sciencedb.13968), recorded at location A on 20 December 2023. The [dataset paper](https://arxiv.org/abs/2410.22849) describes the apparatus. [NOTICE](../NOTICE) lists the authors and the CC BY-NC 4.0 license.
@@ -51,7 +57,7 @@ The reflected light carries information about the **slope** of the water surface
 4. **Recover relative levels.** Starting at zero for gauge 1, the solver adds `10 × m × (x[j+1] − x[j])` millimeters at each step. The factor 10 converts centimeters to millimeters. In frame 4, the mean angle for the interval between gauges 4 and 5 exceeds its reference by 0.03092 rad, giving a slope of 0.02726. The signed spacing is −12 cm, so the solver places gauge 5 about 3.27 mm below gauge 4.
 5. **Compare frames.** `solve` computes the range of the eight relative levels in each frame and selects the earliest maximum. In frame 4, the estimated levels at gauges 4 and 8 are +6.5207 and −12.4411 mm relative to gauge 1. Subtracting them cancels the arbitrary height origin and gives **18.9618 mm**.
 
-## Verification
+## Solvability and checks
 
 An initial linear approximation gave 19.4823 mm, an absolute error of 1.38729 mm. We then used the numerical inversion above on the same clip. The [reference solution](../solution/solve.py) produced the following answer.
 
@@ -59,6 +65,19 @@ An initial linear approximation gave 19.4823 mm, an absolute error of 1.38729 mm
 {"frame": 4, "highest_point": 4, "lowest_point": 8, "height_difference_mm": 18.9618}
 ```
 
-The [verifier](../tests/evaluate.py) requires an exact frame and both gauge IDs in the correct order. All three match. The absolute error is `18.9618 − 18.09501 = 0.86679 mm`, within the inclusive 1.00 mm tolerance, so **reward = 1**. This verifies solvability for this selected clip. The tolerance is a scoring choice, and the result does not establish accuracy on unseen recordings.
+The [verifier](../tests/evaluate.py) requires an exact frame and both gauge IDs in the correct order. All three match. The absolute error is `18.9618 − 18.09501 = 0.86679 mm`, within the inclusive 1.00 mm tolerance, so **reward = 1**.
 
-As a check without images, Codex received only the prompt and calibration. It guessed frame 0, gauge 1 highest, gauge 8 lowest and 20 mm, scoring 0. Only one of the 336 possible combinations of frame and ordered gauge pair is correct.
+The [measurement checks](validation/uncertainty.md) show why the inversion has a unique solution on the small-slope branch. Moving the gauge alignment by one reading changed the measured peak by at most 0.0181 mm. Moving the projected sampling points by half a pixel along either axis changed the estimate by at most 0.0756 mm. The same note reports the larger calibration shifts that failed and the results on the other 69 screened windows. The [reproduction script](validation/verify_measurements.py) reads the task inputs and authoring tables without modifying them.
+
+As a check without images, Codex received only the prompt and calibration. It guessed frame 0, gauge 1 highest, gauge 8 lowest and 20 mm, scoring 0. A uniform guess over six frames and 8 × 7 ordered pairs has a 1/336 chance (about 0.30%) of matching the discrete fields before the numerical check. The gauge order follows the physical coordinates, and the frame order preserves time.
+
+## Frontier model trial
+
+GPT-6.3 Astra at `xhigh` completed a blind Harbor trial with the solving container offline and web search disabled. The submitted JSON passed the frame and both gauge checks. Its 19.23 mm estimate missed the measured span by 1.13499 mm, so **reward = 0**. The [trial analysis](astra-xhigh/README.md) compares intermediate estimates with the final reconstruction and links the submitted answer, verifier outputs and 64 redacted tool summaries.
+
+## Use of OpenAI Codex
+
+- **Task construction.** Codex helped develop the task concept, locate the source recording, screen candidate clips and prepare the calibration, prompt and Harbor files. The six TIFFs retain the sensor's original pixel values.
+- **Reference algorithm.** Codex implemented the four-channel sampling and slope integration, tested the initial linear approximation and implemented numerical inversion after checking that approximation against the measured gap.
+- **Verifier.** Codex wrote code to align the gauge readings and compute the label, implemented the offline JSON and decimal tolerance checks, and prepared tests for malformed submissions and boundary values.
+- **Experimental validation.** Codex ran the calibration and sensitivity checks, the image-free control, blind model evaluations and Harbor Oracle and Nop checks. The recorded wave gauges supplied the scoring values. GPT-6.3 Astra was the model evaluated in the linked trial.

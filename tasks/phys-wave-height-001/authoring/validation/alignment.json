@@ -1,0 +1,63 @@
+{
+  "offset_samples": 7,
+  "mean_correlation": -0.9759154625479949,
+  "first_zero_based_data_row": 5335,
+  "sensitivity": [
+    {
+      "offset": 0,
+      "correlation": -0.9099503163107631,
+      "frame": 5,
+      "highest_point": 4,
+      "lowest_point": 8,
+      "height_difference_mm": 17.760535
+    },
+    {
+      "offset": 6,
+      "correlation": -0.9749165521238,
+      "frame": 4,
+      "highest_point": 4,
+      "lowest_point": 8,
+      "height_difference_mm": 18.0769175
+    },
+    {
+      "offset": 7,
+      "correlation": -0.9759154625479949,
+      "frame": 4,
+      "highest_point": 4,
+      "lowest_point": 8,
+      "height_difference_mm": 18.09501
+    },
+    {
+      "offset": 8,
+      "correlation": -0.9740391784968494,
+      "frame": 4,
+      "highest_point": 4,
+      "lowest_point": 8,
+      "height_difference_mm": 18.1075625
+    },
+    {
+      "offset": 16006,
+      "correlation": -0.9701648865654098,
+      "frame": 5,
+      "highest_point": 4,
+      "lowest_point": 8,
+      "height_difference_mm": 17.87346
+    },
+    {
+      "offset": 16007,
+      "correlation": -0.9713891766506874,
+      "frame": 4,
+      "highest_point": 4,
+      "lowest_point": 8,
+      "height_difference_mm": 17.9472825
+    },
+    {
+      "offset": 16008,
+      "correlation": -0.9697788639378496,
+      "frame": 4,
+      "highest_point": 4,
+      "lowest_point": 8,
+      "height_difference_mm": 17.97139
+    }
+  ]
+}
